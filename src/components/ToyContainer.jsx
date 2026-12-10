@@ -10,7 +10,7 @@ function ToyContainer({ toys, onDelete }) {
     });
   }
   return (
-    <div id="toy-collection">
+    <div id="toy-collection" data-testid="toy-collection">
       {toys.map((toy) => (
         <ToyCard 
         key={toy.id} 
